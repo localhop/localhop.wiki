@@ -1,6 +1,15 @@
 Misc
 - [ ] Grab friends & groups (existing) to invite to an event
 
+Groups
+- [ ] Create group
+
+Friends
+- [ ] Procedures to handle requests
+
+Notifications
+- [ ] Stuff having to do with notifications
+
 Users
 - [ ] Delete
 - [ ] Update location

@@ -1,0 +1,19 @@
+Misc
+- [ ] Grab friends & groups (existing) to invite to an event
+
+Users
+- [ ] Delete
+- [ ] Update location
+- [ ] Find user by phone number
+
+Event Planning
+- [ ] Get user favorites
+- [ ] Get recent events
+
+Events
+- [ ] Create Event
+-     [ ]  Serialize user ids into string parameter so that event/user invite status can be managed from stored procedure
+- [ ] Create, Retrieve Chat messages for an event (with user info)
+- [ ] Update user status
+- [ ] Retrieve User status for an event
+- [ ] Get associated user location data

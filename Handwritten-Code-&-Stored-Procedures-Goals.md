@@ -1,5 +1,5 @@
 Misc
-- [ ] Grab friends & groups (existing) to invite to an event
+- [x] Grab friends & groups (existing) to invite to an event
 
 Groups
 - [ ] Create group

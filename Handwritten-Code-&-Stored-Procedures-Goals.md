@@ -13,7 +13,7 @@ Notifications
 Users
 - [ ] Delete
 - [x] Update location
-- [ ] Find user by phone number
+- [x] Find user by phone number
 
 Event Planning
 - [ ] Get user favorites

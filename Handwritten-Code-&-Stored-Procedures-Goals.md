@@ -12,7 +12,7 @@ Notifications
 
 Users
 - [ ] Delete
-- [ ] Update location
+- [x] Update location
 - [ ] Find user by phone number
 
 Event Planning
@@ -21,6 +21,7 @@ Event Planning
 
 Events
 - [ ] Create Event
+- [x] Retrieve Events
 - [ ]  Serialize user ids into string parameter so that event/user invite status can be managed from stored procedure
 - [ ] Create, Retrieve Chat messages for an event (with user info)
 - [ ] Update user status

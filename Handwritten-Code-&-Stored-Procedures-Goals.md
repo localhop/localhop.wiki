@@ -16,8 +16,8 @@ Users
 - [x] Find user by phone number
 
 Event Planning
-- [ ] Get user favorites
-- [ ] Get recent events
+- [x] Get user favorites
+- [x] Get recent events
 
 Events
 - [ ] Create Event

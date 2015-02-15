@@ -2,7 +2,7 @@ Misc
 - [x] Grab friends & groups (existing) to invite to an event
 
 Groups
-- [ ] Create group
+- [x] Create group
 
 Friends
 - [ ] Procedures to handle requests
